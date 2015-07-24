@@ -15,5 +15,7 @@ The things that I hope to see:
 - Scoreboard (player name, won/lost, time, opponent's name)
 - "Unhackable" memory management with randomized algorithms (*1) and obfuscation of whatever necessary (*2).
 
+
 *1. Implementing an algorithm of algorithms. I'm not sure if this idea exists anywhere, so I'm just making up a term.
+
 *2. Based off of the randomized algorithms, what goes in the memory could be obfuscated. So regardless of having the source code, it will be difficult to reverse.
